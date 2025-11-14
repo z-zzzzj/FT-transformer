@@ -1,0 +1,53 @@
+# 忽略大文件和敏感数据
+*.pkl
+*.pth
+*.csv
+*.log
+*.png
+
+# 忽略Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 忽略虚拟环境
+venv/
+env/
+ENV/
+
+# 忽略IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 忽略模型和预处理器文件
+artifacts/
+
+# 忽略数据文件
+data/
+
+# 忽略临时文件
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
